@@ -3460,6 +3460,22 @@ input, select, textarea {
 					background-color: rgba(255, 255, 255, 0.2);
 				}
 
+			.wrapper.style1 .button.icon.solid {
+				background-color: #fce177;
+				color: #2e3842;
+				letter-spacing: normal;
+				text-shadow: none;
+				box-shadow: none;
+			}
+
+			.wrapper.style1 .button.icon.solid:hover {
+				background-color: #ffeb9c;
+			}
+
+			.wrapper.style1 .button.icon.solid:active {
+				background-color: #f4cf56;
+			}
+
 			@media screen and (max-width: 736px) {
 
 				.wrapper.style1 .features li {
